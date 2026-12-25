@@ -1,0 +1,70 @@
+[h1]A-Frame Tow Bar & Folding Bike / A字拖车杆与折叠自行车[/h1]
+[b]1.0.0[/b] · Code mod · Requires / 前置：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3834614258]ZED ZONE Code Mod Loader[/url]
+
+[hr][/hr]
+
+[h2]English[/h2]
+Take your car and your bike along with the RV.
+
+[h3]A-Frame Tow Bar[/h3]
+[list]
+[*][b]Craft[/b] at the [b]Advanced Workbench[/b]: Tow Hitch x1, Iron Tube x6, Iron Wire x7. Same research unlock as the Tow Hitch. Not in loot or shops.
+[*][b]Fit[/b] it in the tow vehicle's [b]Tow Hitch[/b] slot (e.g. the RV).
+[*][b]Couple:[/b] reverse until the back of the tow vehicle is at the nose of the car, then press [b]J[/b]. Press [b]J[/b] again to uncouple (stop first).
+[*][b]Weight rule:[/b] you can only tow vehicles [b]lighter[/b] than the tow vehicle. The RV can tow a car or a van, but a van cannot tow the RV.
+[/list]
+
+[h3]Folding Bike[/h3]
+[list]
+[*][b]Fold:[/b] a parked bicycle's card gets a [b]Fold [K][/b] row next to Search and Ride. The basket must be empty.
+[*]It becomes a 12x6, 12 kg [b]Folded Bicycle[/b] that keeps its size, colour and name. Store it in the RV or your bag.
+[*][b]Unfold:[/b] Deploy it like a sleeping bag (or drop it). It becomes a rideable bike again. You can place several in a row with right-click.
+[/list]
+
+[h3]Keys[/h3]
+[b]J[/b] couple / uncouple · [b]K[/b] fold bike · [b]F8[/b] diagnostics to the log. All keys can be changed in the config.
+
+[h3]Install[/h3]
+[olist]
+[*]Exit the game and subscribe to the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3834614258]ZED ZONE Code Mod Loader[/url].
+[*]Run [i]install.cmd[/i] in [i]steamapps/workshop/content/1211600/3834614258/[/i].
+[*]Subscribe to this mod and start the game from Steam.
+[/olist]
+Settings: [i]BepInEx/config/local.zedzone.towandbike.cfg[/i] (edit with the game closed). Windows x64; multiplayer untested.
+[b]Before uninstalling:[/b] unfold all folded bikes and remove the A-frame from your vehicles, or those items may disappear. Keep a save backup.
+[b]Bug reports:[/b] include the mod version, the steps to reproduce and [i]BepInEx/LogOutput.log[/i] (copy it before restarting the game). For bike problems, set [i]LogDeploySteps = true[/i] first.
+Source (MIT): [url=https://github.com/HermanRas/ZedZone_A-Frame_TowRig_BikeFold]GitHub[/url]
+
+[hr][/hr]
+
+[h2]中文[/h2]
+房车出行，也能带上小车和自行车。
+
+[h3]A字拖车杆[/h3]
+[list]
+[*]在[b]高级工作台[/b]制作：拖车钩×1、铁管×6、铁丝×7。与拖车钩共用科技解锁条件，不会出现在战利品或商店中。
+[*]装在牵引车（例如房车）的[b]拖车钩[/b]槽位。
+[*][b]连接：[/b]倒车，让牵引车尾部靠近要带走的车的车头，按 [b]J[/b]。再按 [b]J[/b] 断开（先停车）。
+[*][b]重量规则：[/b]只能拖[b]比牵引车轻[/b]的车辆。房车可以拖小轿车或面包车，面包车拖不动房车。
+[/list]
+
+[h3]折叠自行车[/h3]
+[list]
+[*][b]折叠：[/b]停着的自行车的互动菜单里会多出 [b]Fold [K][/b]（与“搜索”“骑行”并列）。车筐必须是空的。
+[*]变成12×6格、重12公斤的[b]折叠自行车[/b]，保留尺寸、颜色和名字，可以放进房车或背包。
+[*][b]展开：[/b]像睡袋一样部署（或丢在地上），即变回可以骑的自行车。可以用右键连续摆放多辆。
+[/list]
+
+[h3]按键[/h3]
+[b]J[/b] 连接/断开 · [b]K[/b] 折叠自行车 · [b]F8[/b] 写入诊断日志。所有按键都可以在配置文件中修改。
+
+[h3]安装[/h3]
+[olist]
+[*]退出游戏，订阅 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3834614258]ZED ZONE 代码模组加载器[/url]。
+[*]运行 [i]steamapps/workshop/content/1211600/3834614258/[/i] 里的 [i]install.cmd[/i]。
+[*]订阅本模组，从 Steam 启动游戏。
+[/olist]
+配置文件：[i]BepInEx/config/local.zedzone.towandbike.cfg[/i]（请在退出游戏后编辑）。仅支持 Windows x64，联机未测试。
+[b]卸载前：[/b]请展开所有折叠自行车，并从车辆上拆下A字拖车杆，否则这些物品可能会消失。请保留存档备份。
+[b]问题反馈：[/b]请附上模组版本、复现步骤和 [i]BepInEx/LogOutput.log[/i]（请在重启游戏前复制）。自行车相关的问题，请先开启 [i]LogDeploySteps = true[/i]。
+源码（MIT）：[url=https://github.com/HermanRas/ZedZone_A-Frame_TowRig_BikeFold]GitHub[/url]

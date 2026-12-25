@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Shared paths come from ZedModKit\Directory.Build.props ($(BepInExCore), $(InteropDir)).
+       Build (game closed):  ZedModKit\src\TowAndBike\build-docker.ps1 -->
+  <PropertyGroup>
+    <AssemblyName>TowAndBike</AssemblyName>
+    <RootNamespace>TowAndBike</RootNamespace>
+    <Version>1.0.0</Version>
+    <OutputPath>bin\</OutputPath>
+  </PropertyGroup>
+
+  <!-- -p:Flavor=Workshop builds the Steam Workshop DLL (deploy logging off by default). Default = GitHub build (logging on). -->
+  <PropertyGroup Condition="'$(Flavor)' == 'Workshop'">
+    <DefineConstants>$(DefineConstants);WORKSHOP</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx.Core"><HintPath>$(BepInExCore)BepInEx.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BepInEx.Unity.IL2CPP"><HintPath>$(BepInExCore)BepInEx.Unity.IL2CPP.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BepInEx.Unity.Common"><HintPath>$(BepInExCore)BepInEx.Unity.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppInterop.Runtime"><HintPath>$(BepInExCore)Il2CppInterop.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppInterop.Common"><HintPath>$(BepInExCore)Il2CppInterop.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(BepInExCore)0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <!-- All generated game/Unity interop assemblies -->
+    <Reference Include="$(InteropDir)*.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <!-- Built-in folded-bike icons (snapshots of the game's own bicycle render), used until the player captures their own. -->
+  <ItemGroup>
+    <EmbeddedResource Include="Icons\*.px" LogicalName="TowAndBike.Icons.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>
