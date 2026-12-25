@@ -3,3 +3,5 @@ obj/
 release/
 *.user
 .vs/
+workshop/upload_images/
+workshop/workshop_item.vdf
